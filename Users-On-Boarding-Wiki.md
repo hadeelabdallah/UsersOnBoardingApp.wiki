@@ -2,11 +2,14 @@ This application was built based on the [udemy course](https://www.udemy.com/cou
 
 # Newly Learned Information
 
-* Setting the location uri in a response
-`
+* Setting the location uri in ResponseEntity
+
+```
 @PostMapping("/users")
 public ResponseEntity createUser(@RequestBody User user){
     User saved = userDaoService.save(user);
     URI location = ServletUriComponentsBuilder.fromCurrentRequestUri().path("/{id}").buildAndExpand(saved.getId()).toUri();
     return ResponseEntity.created(location).build();
-}`
+}
+```
+
