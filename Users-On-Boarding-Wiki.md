@@ -7,6 +7,7 @@ This application was built based on the [udemy course](https://www.udemy.com/cou
 3. Add a [DELETE endpoint](https://github.com/hadeelabdallah/UsersOnBoardingApp/commit/b76e018b54d7cc29ca6a7855f9120666c9f4da0f) to remove users.
 4. Add [validation for request body](https://github.com/hadeelabdallah/UsersOnBoardingApp/commit/dab797fbd7ee3f135e91eda3855a166cb5f62b8c).
 5. HATEOAS - adding link to other resources with API response, ex. [return a link to all users with get user](https://github.com/hadeelabdallah/UsersOnBoardingApp/commit/de89dffa4fd5898d5b106a5bed7f4f69e79c2206).
+6. [Internationalization](https://github.com/hadeelabdallah/UsersOnBoardingApp/commit/660d81d8260e9727d3a4b01fda15db11640c00e2).
 
 # Newly Learned Information
 
@@ -32,6 +33,23 @@ EntityModel<User> resource = EntityModel.of(user);
 WebMvcLinkBuilder webMvcLinkBuilder = linkTo(methodOn(this.getClass()).retrieveAll());
 resource.add(webMvcLinkBuilder.withRel("all-users"));
 ```
+* Internationalization
 
-
+Define a LocaleResolver Bean 
+```
+ @Bean
+LocaleResolver localeResolver(){
+    AcceptHeaderLocaleResolver localeResolver = new AcceptHeaderLocaleResolver();
+    localeResolver.setDefaultLocale(Locale.US);
+    return localeResolver;
+}
+```
+Define where are the messages located in the properties file
+```
+spring.messages.basename=messages
+```
+Call the get message with the locale to get the translated string
+```
+resourceBundleMessageSource.getMessage("message.good.morning", null, LocaleContextHolder.getLocale());
+```
 
