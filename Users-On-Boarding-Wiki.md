@@ -11,7 +11,7 @@ This application was built based on the [udemy course](https://www.udemy.com/cou
 
 # Newly Learned Information
 
-* Setting the location uri in ResponseEntity
+* **Setting the location uri in ResponseEntity**
 
 ```
 @PostMapping("/users")
@@ -22,9 +22,9 @@ public ResponseEntity createUser(@RequestBody User user){
 }
 ```
 
-* ControllerAdvice Annotation used when methods are shared across multiple controllers.
+* **ControllerAdvice** Annotation used when methods are shared across multiple controllers.
 
-* HATEOAS - Add links to other endpoints with API responses.
+* **HATEOAS** - Add links to other endpoints with API responses.
 
 ```
 import static org.springframework.hateoas.server.mvc.WebMvcLinkBuilder.*;
@@ -33,7 +33,7 @@ EntityModel<User> resource = EntityModel.of(user);
 WebMvcLinkBuilder webMvcLinkBuilder = linkTo(methodOn(this.getClass()).retrieveAll());
 resource.add(webMvcLinkBuilder.withRel("all-users"));
 ```
-* Internationalization
+* **Internationalization**
 
 Define a LocaleResolver Bean 
 ```
