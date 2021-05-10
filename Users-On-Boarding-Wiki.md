@@ -8,6 +8,9 @@ This application was built based on the [udemy course](https://www.udemy.com/cou
 4. Add [validation for request body](https://github.com/hadeelabdallah/UsersOnBoardingApp/commit/dab797fbd7ee3f135e91eda3855a166cb5f62b8c).
 5. HATEOAS - adding link to other resources with API response, ex. [return a link to all users with get user](https://github.com/hadeelabdallah/UsersOnBoardingApp/commit/de89dffa4fd5898d5b106a5bed7f4f69e79c2206).
 6. [Internationalization](https://github.com/hadeelabdallah/UsersOnBoardingApp/commit/660d81d8260e9727d3a4b01fda15db11640c00e2).
+7. Rest assured testing [example](https://github.com/hadeelabdallah/UsersOnBoardingApp/commit/ee00a9fbe007aec0ca248af4397a49eb0194d77e), For more information look at [this](https://github.com/rest-assured/rest-assured/wiki/Usage#getting-response-data).
+8. [Swagger2](https://github.com/hadeelabdallah/UsersOnBoardingApp/commit/9c2d597226c9a9afb32df4caea1a688c0f298f0b).
+9. Enabling monitoring [ACTUATOR](https://github.com/hadeelabdallah/UsersOnBoardingApp/commit/db4d9a144dd1443d6b33c6e92927f735787ca627).
 
 # Newly Learned Information
 
