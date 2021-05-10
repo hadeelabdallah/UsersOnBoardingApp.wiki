@@ -15,6 +15,7 @@ This application was built based on the [udemy course](https://www.udemy.com/cou
 11. [API Versioning](https://github.com/hadeelabdallah/UsersOnBoardingApp/commit/48ca72a281f4aaac9053c44f67268327f4be197e) - using different methods: URL, params, Accept header(produces) or custom headers.
 12. [Basic Authentication](https://github.com/hadeelabdallah/UsersOnBoardingApp/commit/d0ef637e230a261b08d580274044ca56bffdd821) - using a username and password.
 13. [JPA Repository](https://github.com/hadeelabdallah/UsersOnBoardingApp/commit/1c0a692c5d72173873e83ddfee7d7958d73a418c).
+14. Extend the application to create and get posts for users - [add posts endpoints](https://github.com/hadeelabdallah/UsersOnBoardingApp/commit/522213ddac3b6b0818cd677b93a512f732eddb5f).
 
 # Newly Learned Information
 
