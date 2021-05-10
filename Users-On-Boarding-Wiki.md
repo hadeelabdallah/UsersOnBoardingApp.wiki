@@ -12,6 +12,9 @@ This application was built based on the [udemy course](https://www.udemy.com/cou
 8. [Swagger2](https://github.com/hadeelabdallah/UsersOnBoardingApp/commit/9c2d597226c9a9afb32df4caea1a688c0f298f0b).
 9. Enabling monitoring [ACTUATOR](https://github.com/hadeelabdallah/UsersOnBoardingApp/commit/db4d9a144dd1443d6b33c6e92927f735787ca627).
 10. [Dynamic Filtering](https://github.com/hadeelabdallah/UsersOnBoardingApp/commit/0948d213a0eec9dd63932d0bd27f805fcf0c044e) - Choosing which fields to return in a JSON response.
+11. [API Versioning](https://github.com/hadeelabdallah/UsersOnBoardingApp/commit/48ca72a281f4aaac9053c44f67268327f4be197e) - using different methods: URL, params, Accept header(produces) or custom headers.
+12. [Basic Authentication](https://github.com/hadeelabdallah/UsersOnBoardingApp/commit/d0ef637e230a261b08d580274044ca56bffdd821) - using a username and password.
+13. [JPA Repository](https://github.com/hadeelabdallah/UsersOnBoardingApp/commit/1c0a692c5d72173873e83ddfee7d7958d73a418c).
 
 # Newly Learned Information
 
