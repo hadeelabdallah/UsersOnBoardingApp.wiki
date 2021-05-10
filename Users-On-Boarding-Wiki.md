@@ -11,6 +11,7 @@ This application was built based on the [udemy course](https://www.udemy.com/cou
 7. Rest assured testing [example](https://github.com/hadeelabdallah/UsersOnBoardingApp/commit/ee00a9fbe007aec0ca248af4397a49eb0194d77e), For more information look at [this](https://github.com/rest-assured/rest-assured/wiki/Usage#getting-response-data).
 8. [Swagger2](https://github.com/hadeelabdallah/UsersOnBoardingApp/commit/9c2d597226c9a9afb32df4caea1a688c0f298f0b).
 9. Enabling monitoring [ACTUATOR](https://github.com/hadeelabdallah/UsersOnBoardingApp/commit/db4d9a144dd1443d6b33c6e92927f735787ca627).
+10. [Dynamic Filtering](https://github.com/hadeelabdallah/UsersOnBoardingApp/commit/0948d213a0eec9dd63932d0bd27f805fcf0c044e) - Choosing which fields to return in a JSON response.
 
 # Newly Learned Information
 
